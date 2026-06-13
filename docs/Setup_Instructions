@@ -1,0 +1,10 @@
+Setup Instructions
+
+Environment Metadata
+JDK Version Used**: OpenJDK 17
+Execution Ecosystem: Terminal CLI / IntelliJ IDEA
+
+How to Compile and Execute
+1. Open your native terminal window and change directory into the root of `LearnTrack`.
+2. Compile all source code units simultaneously:
+   javac -d out src/com/airtribe/learntrack/*.java src/com/airtribe/learntrack/entity/*.java src/com/airtribe/learntrack/service/*.java src/com/airtribe/learntrack/exception/*.java src/com/airtribe/learntrack/util/*.java

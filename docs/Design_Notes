@@ -1,0 +1,10 @@
+Architectural Notes
+
+ 1. Choice of Dynamic Collections Over Arrays
+`ArrayList` was handpicked over standard native basic matrix allocations because student, course, and enrollment sizes grow at indeterminate scale. Native arrays require strict predetermined allocation thresholds, whereas `ArrayList` abstracts layout growth automatically.
+
+ 2. Implementation of Static Utility States
+The `IdGenerator` logic depends entirely on `static` sequence counters. This ensures that every individual object instantiation reads from a single synchronized sequence index, preventing ID conflicts.
+
+ 3. Structural Inherited Entities
+`Person` handles shared user metadata profiles (`id`, `firstName`, `lastName`, `email`), which allows `Student` to cleanly inherit those fields via `super()`. Polymorphism shines inside `getDisplayName()`, tailoring output presentations cleanly depending on execution parameters.

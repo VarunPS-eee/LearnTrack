@@ -1,0 +1,9 @@
+Structural JVM Architecture Summary
+
+JDK vs JRE vs JVM
+JDK (Java Development Kit): The holistic package offering execution runtimes (JRE) combined with developer compilation tools like `javac`.
+JRE (Java Runtime Environment): Provides basic structural setups and class dependencies required to read and open compiled applications without developer environments.
+JVM (Java Virtual Machine): The core engine executing instructions line-by-line into machine platform signals.
+
+Bytecode and Portability
+Bytecode represents highly optimized binary patterns (.class documents) that run uniformly across independent hardware layers without compilation changes. This abstracts system variance, keeping the philosophy of "write once, run anywhere" alive.

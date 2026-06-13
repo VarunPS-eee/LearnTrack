@@ -1,0 +1,19 @@
+LearnTrack: Console Student & Course Management System
+
+LearnTrack is an interactive terminal program written in Core Java designed around cleanly separated architectural layers, robust custom exceptional tracking models, and polymorphism.
+
+Class Relationship Overview
+
+      +-----------------------------------------+
+      |                 Person                  |
+      +-----------------------------------------+
+                           ^
+                           | (Inheritance)
+      +-----------------------------------------+
+      |                 Student                 |
+      +-----------------------------------------+
+                           ^
+                           | (Tracks ID)
+ +-------------+     +-----+-------+     +------------+
+ |   Course    |<----+ Enrollment  |---->| StudentSvc |
+ +-------------+     +-------------+     +------------+
